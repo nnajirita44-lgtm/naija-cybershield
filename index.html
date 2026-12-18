@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta
+    content="Naija CyberShield: practise spotting scams, check links and messages, and learn what to do in the first hour after a scam."
+    name="description" />
+  <title>Naija CyberShield | Think Before You Click</title>
+  <link href="static/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="sp"></div>
+  <header class="site-header">
+    <a aria-label="Naija CyberShield home" class="brand" href="#home"><span class="brand-mark">N</span><span>NAIJA
+        <b>CYBERSHIELD</b></span></a>
+    <button aria-controls="nav" aria-expanded="false" class="menu-toggle" id="mt">☰ <span
+        class="sr-only">Menu</span></button>
+    <nav class="main-nav" id="nav"><a data-t="1" href="#home">Practise</a><a data-t="69" href="#founder">Founder</a><a
+        data-t="2" href="#tools">Safety tools</a><a data-t="3" href="#learn">Learn</a><a data-t="85"
+        href="#kids">Kids</a><a data-t="70" href="#books">Books</a><a data-t="4" href="#help">Been scammed?</a><a
+        data-t="5" href="#family">Family</a><a href="#buddy">CyberBuddy</a><a data-t="76" href="#contact">Contact</a>
+    </nav>
+    <label class="language-label"><span class="sr-only">Choose language</span>
+      <select aria-label="Choose language" id="lang">
+        <option value="en">English</option>
+        <option value="pcm">Nigerian Pidgin</option>
+        <option value="ig">Igbo</option>
+        <option value="yo">Yorùbá</option>
+        <option value="ha">Hausa</option>
+      </select></label>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1 data-t="6">Think before you click.<br /><span>Stay safe online.</span></h1>
+        <p class="hero-lede" data-t="7">Practise spotting scams on a real-style phone, check suspicious links and
+          messages, and know exactly what to do if something goes wrong.</p>
+        <div class="hero-actions"><a class="btn btn-primary" data-t="8" href="#home">Try the scam test</a><a
+            class="btn btn-ghost" data-t="4" href="#help">Been scammed?</a></div>
+        <div class="hero-proof"><span class="pulse-dot"></span><span data-t="67">Six quick messages. Highlighted red
+            flags. A personal safety plan at the end.</span></div>
+      </div>
+      <div aria-label="Scam spotting game" class="phone">
+        <div class="ptop"><span id="cnt"></span>
+          <div aria-hidden="true" class="dots" id="dots"></div>
+        </div>
+        <div id="screen"></div>
+      </div>
+    </section>
+    <section class="quote-band" id="quotes" aria-label="Safety reminders"><button class="q-btn" id="qp"
+        type="button">‹</button><span class="q-kicker" id="qk"></span>
+      <p class="q-text" id="qt"></p><button class="q-btn" id="qn" type="button">›</button>
+      <div class="q-dots" id="qd" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="section-heading">
+        <h2 data-t="9">Built to fix what other awareness sites miss</h2>
+        <p data-t="10">Most scam advice is a list of tips people forget. Naija CyberShield is built around what actually
+          protects people.</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-panel">
+          <h3 data-t="11">Practise, don’t just read</h3>
+          <p data-t="12">Real-style scams, instant feedback and a plan based on your own mistakes. People remember what
+            they try.</p>
+        </article>
+        <article class="tool-panel">
+          <h3 data-t="13">Help after it happens</h3>
+          <p data-t="14">Few sites say what to do once a scam has worked. Ours gives ordered steps for the first hour,
+            when it matters most.</p>
+        </article>
+        <article class="tool-panel">
+          <h3 data-t="15">Made for families and local life</h3>
+          <p data-t="16">Nigerian scenarios, a language switcher with Pidgin, Igbo, Yorùbá and Hausa, and one tap to
+            send a lesson or a safe word on WhatsApp.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section founder" id="founder">
+      <div class="founder-in">
+        <figure class="founder-photo">
+          <!-- YOUR PHOTO: save it as static/images/founder.jpg (a square picture works best). -->
+          <img src="static/images/founder.jpeg" alt="Photo of the founder of Naija CyberShield" width="340" height="340">
+        </figure>
+        <div class="founder-text">
+          <span class="founder-kicker">Meet the founder</span>
+          <h2>Empress[Rita] Tech</h2>
+          <p class="founder-role">Founder, Naija CyberShield · English and Literary Studies student</p>
+          <p class="founder-headline">Beyond building websites, I build digital experiences that solve problems.</p>
+          <p>I study English and Literary Studies, and I fell in love with technology. Language taught me that every
+            word shapes how a person feels and what they do next. A website is not just pages, pictures and buttons. It
+            is a conversation with people, and every heading, warning and message is part of it.</p>
+          <p>I don’t want my love of language to live only in books. I want to turn it into things people can use:
+            websites that explain clearly, connect with people and solve real problems.</p>
+          <blockquote>Understanding people is just as important as understanding technology.</blockquote>
+        </div>
+      </div>
+
+      <h3 class="founder-sub">How I build</h3>
+      <div class="method-grid">
+        <article class="method-card"><b>1</b>
+          <h4>Research first</h4>
+          <p>I study the purpose, the audience and the place where people will use the site.</p>
+        </article>
+        <article class="method-card"><b>2</b>
+          <h4>Learn from what exists</h4>
+          <p>I look at similar sites to find their strengths, their weaknesses and what frustrates users.</p>
+        </article>
+        <article class="method-card"><b>3</b>
+          <h4>Put users at the centre</h4>
+          <p>Their language, skills, interests and accessibility needs matter more than my own taste.</p>
+        </article>
+        <article class="method-card"><b>4</b>
+          <h4>Design with purpose</h4>
+          <p>Attractive, interactive and easy to use, but every feature must improve the experience.</p>
+        </article>
+        <article class="method-card"><b>5</b>
+          <h4>Build for everyone</h4>
+          <p>I ask how far a site can reach, and whether people from different backgrounds can use it.</p>
+        </article>
+        <article class="method-card"><b>6</b>
+          <h4>Keep improving</h4>
+          <p>Feedback, testing and observation show me what to fix next.</p>
+        </article>
+      </div>
+
+      <div class="founder-close">
+        <p class="founder-why">Even giant marketplaces like Pinduoduo and 1688 raise a fair question: how easily can
+          people from different language backgrounds use them? A website can have great potential and still lose people
+          when its creators overlook who is using it. I look for that gap before I write a single line of code.</p>
+        <p class="founder-why">That is why Naija CyberShield lets you practise instead of just read, helps you after a
+          scam, and speaks Pidgin, Igbo, Yorùbá and Hausa.</p>
+        <blockquote class="big">Why does this website need to exist? Who will benefit? What problem will it solve? And
+          how can I make people genuinely enjoy using it?</blockquote>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading">
+        <h2 data-t="17">Check it before you trust it</h2>
+        <p data-t="18">Simple tools that look for common warning signs. They don’t replace your bank or an official
+          security service.</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-panel">
+          <div class="tool-icon">↗</div>
+          <h3>LinkShield</h3>
+          <p data-t="19">Paste a link to see visible warning signs before you tap it.</p>
+          <label data-t="20" for="li">Paste a web address</label><input autocomplete="off" id="li"
+            placeholder="https://example.com" type="text" />
+          <button class="btn btn-primary full" data-t="21" id="lb">Review link</button>
+          <div aria-live="polite" class="result" id="lr"></div>
+          <small data-t="22">A basic local check, not a live malware scan. No result can guarantee a link is
+            safe.</small>
+        </article>
+        <article class="tool-panel">
+          <div class="tool-icon">!</div>
+          <h3>ScamCheck</h3>
+          <p data-t="23">Paste a suspicious message to check it for pressure tactics and requests for private details.
+          </p>
+          <label data-t="24" for="mi">Paste a message (remove private details first)</label><textarea id="mi"
+            placeholder="Paste the message here..." rows="4"></textarea>
+          <button class="btn btn-primary full" data-t="25" id="mb">Review message</button>
+          <div aria-live="polite" class="result" id="mr"></div>
+          <small data-t="26">Never paste passwords, PINs, OTPs, BVN or bank details.</small>
+        </article>
+        <article class="tool-panel payment-panel">
+          <div class="tool-icon">₦</div>
+          <h3>PaymentShield</h3>
+          <p data-t="27">A transfer screenshot or SMS is not proof that money has arrived.</p>
+          <div id="psl"></div>
+          <div aria-live="polite" class="callout" id="psv"></div>
+          <div class="callout" data-t="31">Never hand over goods based only on a screenshot or a sender’s claim.</div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="learn">
+      <div class="section-heading">
+        <h2 data-t="32">Learn the signs, then keep a copy</h2>
+        <p data-t="33">Short lessons on the tricks people fall for most, plus original guides you can download and share
+          offline.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><img
+            alt="Hooded figure behind a warning sign and falling market charts, with people watching their screens"
+            loading="lazy" src="static/images/scam-alert.jpg" style="object-position:50% 25%" />
+          <div class="card-content">
+            <h3 data-t="34">Scams that promise quick money</h3>
+            <p data-t="35">Fake investments, fake jobs and fake payment alerts all push you to act before you check. If
+              it rushes you or asks for money first, stop.</p>
+          </div>
+        </article>
+        <article class="feature-card"><img
+            alt="Five children using tablets and laptops inside a glowing protective shield" loading="lazy"
+            src="static/images/child-online-safety.jpg" />
+          <div class="card-content">
+            <h3 data-t="36">Children’s online safety</h3>
+            <p data-t="37">Talk about privacy, strangers, games and chat apps early. Children should know they can tell
+              you about anything strange without getting in trouble.</p>
+          </div>
+        </article>
+        <article class="feature-card"><img
+            alt="A shield with a padlock blocking threats while a teacher and students learn together" loading="lazy"
+            src="static/images/cyber-protection.jpg" />
+          <div class="card-content">
+            <h3 data-t="38">Protect your accounts</h3>
+            <p data-t="39">Long, different passwords and two-factor authentication stop most account takeovers. Learn
+              together and share what you know.</p>
+          </div>
+        </article>
+        <!-- ADD YOUR OWN IMAGE: copy this card, put your picture in static/images/ and change the file name, alt text and words.
+<article class="feature-card"><img alt="Describe the picture here" loading="lazy" src="static/images/YOUR-IMAGE.jpg"/><div class="card-content"><h3>Your title</h3><p>Your short text.</p></div></article>
+-->
+      </div>
+      <div class="guide-grid">
+        <a class="guide-card" download="" href="static/guides/think-before-you-click.txt">
+          <h3 data-t="40">Think Before You Click</h3>
+          <p data-t="41">A quick guide to suspicious links and messages.</p><b data-t="68">Download guide ↓</b>
+        </a>
+        <a class="guide-card" download="" href="static/guides/account-safety.txt">
+          <h3 data-t="42">Protect Your Accounts</h3>
+          <p data-t="43">Practical password and account safety habits.</p><b data-t="68">Download guide ↓</b>
+        </a>
+        <a class="guide-card" download="" href="static/guides/fake-payment-alerts.txt">
+          <h3 data-t="44">Spot Fake Payment Alerts</h3>
+          <p data-t="45">What to verify before releasing goods or services.</p><b data-t="68">Download guide ↓</b>
+        </a>
+      </div>
+    </section>
+    <section class="section kids" id="kids">
+      <div class="section-heading">
+        <h2 data-t="83">Kids’ corner: see it, hear it</h2>
+        <p data-t="84">Not reading yet? Look at the pictures and tap Listen.</p>
+      </div>
+      <div class="kids-grid" id="kidsGrid"></div>
+      <p class="kid-note" id="kidNote" aria-live="polite"></p>
+
+      <div class="learning-video-heading">
+        <span class="learning-video-eyebrow">WATCH · LEARN · SHARE SAFELY</span>
+        <h3>CyberShield Video Learning Centre</h3>
+        <p>Short video lessons for children, teenagers, parents and the wider community. Choose a video, watch at your
+          own pace, and talk about what you learned.</p>
+      </div>
+      <div class="learning-video-grid">
+        <article class="learning-video-card">
+          <div class="learning-video-number">LESSON 01</div>
+          <video controls playsinline preload="metadata" controlslist="nodownload"
+            aria-label="Cybersecurity awareness video lesson 1">
+            <source src="static/videos/cybershield-lesson-01.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
+          <div class="learning-video-copy">
+            <h3>Cyber safety video 1</h3>
+            <p>Watch this awareness lesson, then discuss one safety habit you learned with someone you trust.</p>
+          </div>
+        </article>
+        <article class="learning-video-card">
+          <div class="learning-video-number">LESSON 02</div>
+          <video controls playsinline preload="metadata" controlslist="nodownload"
+            aria-label="Cybersecurity awareness video lesson 2">
+            <source src="static/videos/cybershield-lesson-02.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
+          <div class="learning-video-copy">
+            <h3>Cyber safety video 2</h3>
+            <p>Watch this awareness lesson, then discuss one safety habit you learned with someone you trust.</p>
+          </div>
+        </article>
+        <article class="learning-video-card">
+          <div class="learning-video-number">LESSON 03</div>
+          <video controls playsinline preload="metadata" controlslist="nodownload"
+            aria-label="Cybersecurity awareness video lesson 3">
+            <source src="static/videos/cybershield-lesson-03.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
+          <div class="learning-video-copy">
+            <h3>Cyber safety video 3</h3>
+            <p>Watch this awareness lesson, then discuss one safety habit you learned with someone you trust.</p>
+          </div>
+        </article>
+        <article class="learning-video-card">
+          <div class="learning-video-number">LESSON 04</div>
+          <video controls playsinline preload="metadata" controlslist="nodownload"
+            aria-label="Cybersecurity awareness video lesson 4">
+            <source src="static/videos/cybershield-lesson-04.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
+          <div class="learning-video-copy">
+            <h3>Cyber safety video 4</h3>
+            <p>Watch this awareness lesson, then discuss one safety habit you learned with someone you trust.</p>
+          </div>
+        </article>
+        <article class="learning-video-card">
+          <div class="learning-video-number">LESSON 05</div>
+          <video controls playsinline preload="metadata" controlslist="nodownload"
+            aria-label="Cybersecurity awareness video lesson 5">
+            <source src="static/videos/cybershield-lesson-05.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
+          <div class="learning-video-copy">
+            <h3>Cyber safety video 5</h3>
+            <p>Watch this awareness lesson, then discuss one safety habit you learned with someone you trust.</p>
+          </div>
+        </article>
+      </div>
+      <p class="learning-video-note">For children: watch with a parent, teacher or trusted adult. Never share your
+        password, PIN, OTP, home address or private photos online.</p>
+
+      <!-- VIDEOS: only add videos you made yourself, or that you have written permission to use (keep the creator's credit).
+       Save the file in static/videos/ and copy this block inside the section:
+       <figure class="kid-video"><video controls playsinline preload="none" width="640" src="static/videos/your-video.mp4"></video><figcaption>Title. Made by Creator Name.</figcaption></figure>
+       YOUR OWN VOICE: record each sentence and save it as static/audio/en-1.mp3, yo-3.mp3 and so on
+       (language code, a dash, then the card number 1 to 5). The Listen button plays your recording first. -->
+    </section>
+
+    <section class="section" id="books">
+      <div class="section-heading">
+        <h2>Free reading list</h2>
+        <p>Trusted guides from government cybersecurity agencies. We link to the official page instead of copying the
+          files, so you always get the latest version. They are written for small businesses and organisations in the US
+          and UK, but the basics apply anywhere.</p>
+      </div>
+      <div class="book-grid">
+        <article class="book-card"><span class="book-tag">Free · Official PDF</span>
+          <h3>CISA Cyber Essentials Starter Kit</h3>
+          <p class="book-by">CISA, United States</p>
+          <p>A guide for small business and local government leaders on where to start with cybersecurity.</p>
+          <p class="book-for">Best for: small business owners and team leaders</p><a class="btn btn-primary"
+            href="https://www.cisa.gov/cyber-essentials" target="_blank" rel="noopener noreferrer">Open official page
+            ↗</a>
+        </article>
+        <article class="book-card"><span class="book-tag">Free · Official PDF</span>
+          <h3>Cyber Security Toolkit for Boards</h3>
+          <p class="book-by">National Cyber Security Centre, United Kingdom</p>
+          <p>Resources to help leaders understand and manage cyber risk, with a complete PDF you can download.</p>
+          <p class="book-for">Best for: managers, school leaders and committees</p><a class="btn btn-primary"
+            href="https://www.ncsc.gov.uk/collection/board-toolkit" target="_blank" rel="noopener noreferrer">Open
+            official page ↗</a>
+        </article>
+        <article class="book-card"><span class="book-tag">Free · Official PDF</span>
+          <h3>Small Business Cybersecurity: Non-Employer Firms (NIST CSWP 50)</h3>
+          <p class="book-by">NIST, United States</p>
+          <p>Plain cybersecurity basics for people who work for themselves, published in November 2026.</p>
+          <p class="book-for">Best for: freelancers and one-person businesses</p><a class="btn btn-primary"
+            href="https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final"
+            target="_blank" rel="noopener noreferrer">Open official page ↗</a> <a class="book-pdf"
+            href="https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.50.pdf" target="_blank"
+            rel="noopener noreferrer">Direct PDF</a>
+        </article>
+        <!-- ADD A BOOK: copy a card above, then change the tag, title, author, description and link.
+         Only link to the publisher's or author's official page. Never link to a pirated copy. -->
+      </div>
+    </section>
+
+    <section class="section" id="help">
+      <div class="section-heading">
+        <h2 data-t="46">Been scammed? The first hour matters most.</h2>
+        <p data-t="47">Most sites teach you how to avoid scams. Almost none tell you what to do once one has worked.
+          Choose what happened and follow the steps in order. It happens to smart people every day, so don’t be ashamed.
+        </p>
+      </div>
+      <div aria-label="What happened?" class="tabs" id="tabs" role="group"></div>
+      <ol class="steps" id="steps"></ol>
+      <div class="bank-panel" id="banks">
+        <h3 data-t="71">Reach your bank now</h3>
+        <p data-t="72">Call the number on the back of your card, or open your bank’s official page below. Ask them to
+          restrict your account and flag the transfer. Say this:</p>
+        <div class="quote" id="bs">Hello, I believe I have been scammed. Please restrict my account and card now, and
+          flag this transaction: [amount] on [date] to [account number]. Please give me a reference number.</div>
+        <button class="btn btn-primary" id="bcp" type="button" data-l="Copy what to say" data-t="73">Copy what to
+          say</button>
+        <div class="bank-grid">
+          <a class="bank-link" href="https://accessbankplc.com/customer-support/complaint-channels" target="_blank"
+            rel="noopener noreferrer"><b>Access Bank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.ecobank.com/ng/" target="_blank"
+            rel="noopener noreferrer"><b>Ecobank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.zenithbank.com/" target="_blank" rel="noopener noreferrer"><b>Zenith
+              Bank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.ubagroup.com/nigeria/?p=269737" target="_blank"
+            rel="noopener noreferrer"><b>UBA</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.firstbanknigeria.com/" target="_blank"
+            rel="noopener noreferrer"><b>FirstBank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://gtbank.com/help-centre/contact-us" target="_blank"
+            rel="noopener noreferrer"><b>GTBank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.fidelitybank.ng/" target="_blank" rel="noopener noreferrer"><b>Fidelity
+              Bank</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link"
+            href="https://www.stanbicibtc.com/nigeriaholdings/Stanbic-IBTC-Holdings/whats-happening/cybersecurity-awareness"
+            target="_blank" rel="noopener noreferrer"><b>Stanbic IBTC</b><span data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://www.fcmb.com/" target="_blank" rel="noopener noreferrer"><b>FCMB</b><span
+              data-t="74">Official page ↗</span></a>
+          <a class="bank-link" href="https://wemabank.com/" target="_blank" rel="noopener noreferrer"><b>Wema
+              Bank</b><span data-t="74">Official page ↗</span></a>
+        </div>
+        <p class="bank-warn" data-t="75">Never trust phone numbers from adverts, direct messages or search results. Fake
+          bank support accounts exist. Use the number on your card, your bank’s app, or the official page above.</p>
+        <p class="bank-note">Official links last checked on 17 December 2026. If a link ever fails, type your bank’s
+          address yourself.</p>
+      </div>
+
+    </section>
+    <section class="section tools-section" id="family">
+      <div class="section-heading">
+        <h2 data-t="48">Protect someone you love</h2>
+        <p data-t="49">Scammers often target parents and grandparents, and voices can now be copied by software. One
+          simple habit beats most of these tricks.</p>
+      </div>
+      <div class="family">
+        <article class="tool-panel">
+          <h3 data-t="50">Set a family safe word</h3>
+          <p data-t="51">Pick a word only your family knows. If anyone calls or messages asking for money or urgent
+            help, they must say it. No word, no help: hang up and call back on the usual number.</p>
+          <div class="quote" data-t="52" id="fm">Quick favour: let’s pick a family safe word. If anyone ever messages or
+            calls asking for money or urgent help, even if it sounds like me, ask for the word. If they can’t say it,
+            hang up and call me back on my normal number.</div>
+          <button class="btn btn-primary full" data-l="Copy message to send" data-t="53" id="cp">Copy message to
+            send</button><a class="btn btn-ghost full" data-t="54" id="wa" rel="noopener" target="_blank">Send on
+            WhatsApp</a>
+        </article>
+        <article class="tool-panel">
+          <h3 data-t="55">Five rules to teach anyone</h3>
+          <ol class="plan">
+            <li data-t="56"><b>Pause.</b> Real organisations give you time.</li>
+            <li data-t="57"><b>Verify.</b> Use a number or app you already trust.</li>
+            <li data-t="58"><b>Never pay</b> by gift card or crypto because a message asked.</li>
+            <li data-t="59"><b>Keep it open.</b> “Don’t tell anyone” means “tell someone”.</li>
+            <li data-t="60"><b>Report early.</b> It can save money and protect others.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+    <section class="buddy-section" id="buddy">
+      <div class="buddy-visual">
+        <div class="buddy-orbit"><span>✦</span><span>●</span><span>✧</span></div>
+        <div class="buddy-face">C</div>
+      </div>
+      <div class="buddy-content">
+        <h2>CyberBuddy</h2>
+        <p data-t="61">Ask about phishing, suspicious links, OTP safety, fake payment alerts or what to do after a scam.
+          It’s a simple offline helper with ready-made answers, not a live AI.</p>
+        <div class="chat-window">
+          <div aria-live="polite" class="chat-log" id="cl"></div>
+          <form class="chat-form" id="cf"><input aria-label="Your question" autocomplete="off" id="ci" maxlength="1000"
+              placeholder="Ask CyberBuddy..." type="text" /><button class="btn btn-primary" data-t="62"
+              type="submit">Send</button></form>
+        </div>
+        <p class="small-note" data-t="63">Never share passwords, PINs or real OTPs in this chat.</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading">
+        <h2 data-t="77">Get in touch</h2>
+        <p data-t="78">Questions, feedback or a scam story to share? I would love to hear from you.</p>
+      </div>
+      <!-- YOUR DETAILS: replace the 3 placeholders below.
+       1. WhatsApp: in the link, change 234XXXXXXXXXX to your number with country code and NO plus sign or leading zero (08012345678 becomes 2348012345678). Also change the number shown on the card.
+       2. Email: change yourname@example.com in the link and on the card.
+       3. Address: change the text on the Address card. For your safety, a city and state or your school is better than a home address. -->
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3>WhatsApp</h3>
+          <p class="contact-detail">+2349063091884</p><a class="btn btn-primary" data-t="79"
+            href="https://wa.me/2349063091884?text=Hello%20Naija%20CyberShield" target="_blank"
+            rel="noopener noreferrer">Chat on WhatsApp</a>
+        </article>
+        <article class="contact-card">
+          <h3>Email</h3>
+          <p class="contact-detail">nnajirita44@gmail.com</p><a class="btn btn-primary" data-t="80"
+            href="mailto:nnajirita44@gmail.com?subject=Hello%20Naija%20CyberShield">Send an email</a>
+        </article>
+        <article class="contact-card">
+          <h3 data-t="81">No 2 kenyatta Str Uwani Enugu</h3>
+          <p class="contact-detail">[No 2 kenyatta Str Uwani Enugu]</p>
+        </article>
+      </div>
+      <p class="contact-note" data-t="82">For your safety, never send passwords, OTPs, BVN or card details when you
+        contact me.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="brand"><span class="brand-mark">N</span><span>NAIJA <b>CYBERSHIELD</b></span></div>
+    <p data-t="64">Cybersecurity awareness for a more informed digital community.</p>
+    <p class="footer-small" data-t="65">© 2026 Naija CyberShield · Educational project. Not a bank, emergency service or
+      certified security scanner.</p>
+  </footer>
+  <aside class="shield"><button aria-controls="shp" aria-expanded="false" id="shb">Shield <span
+        id="shn">0/6</span></button>
+    <div hidden="" id="shp">
+      <p id="shm"></p>
+      <div class="sbar"><i id="shbar"></i></div>
+      <ul id="shl"></ul><a class="btn btn-primary full" hidden="" id="shw" rel="noopener" target="_blank">Share my
+        Shield on WhatsApp</a>
+    </div>
+  </aside>
+  <script src="static/lang.js"></script>
+  <script src="static/app.js"></script>
+  <script src="static/effects.js"></script>
+</body>
+
+</html>

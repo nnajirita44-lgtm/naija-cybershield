@@ -1,0 +1,11 @@
+NAIJA CYBERSHIELD — PROTECT YOUR ACCOUNTS
+
+1. Use a different, long password for each important account.
+2. Use a password manager where appropriate and keep its master password private.
+3. Turn on multi-factor authentication when available.
+4. Never share OTPs, PINs, recovery codes or passwords with callers or chat contacts.
+5. Keep your phone, browser and apps updated.
+6. Review account recovery options and sign out of devices you no longer use.
+7. Be careful with app permissions and public posts.
+
+If you think an account is compromised, use the service's official recovery process.
